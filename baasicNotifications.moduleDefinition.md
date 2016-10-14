@@ -7,7 +7,7 @@ The angular.module is a global place for creating, registering or retrieving mod
 **Example:**
 ```js
 (function (Main) {
-  "use strict";
+  'use strict';
   var dependencies = [
     "baasic.api",
     "baasic.membership",
