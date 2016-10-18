@@ -47,9 +47,9 @@ Parses find user subscriptions route which can be expanded with additional optio
 **Example**:
 ```js
 baasicNotificationsRouteService.subscriptions.users.find.expand({
-                                searchQuery: '<search-phrase>',
-                                channels: '<channel-name>,<channel-name>'
-                            });
+    searchQuery: '<search-phrase>',
+    channels: '<channel-name>,<channel-name>'
+});
 ```
 
 
@@ -61,8 +61,8 @@ Parses get user subscription route; this route should be expanded with the Id of
 **Example**:
 ```js
 baasicNotificationsRouteService.subscriptions.users.get.expand({
-                                id: '<subscription-id>'
-                            });
+    id: '<subscription-id>'
+});
 ```
 
 
@@ -77,14 +77,14 @@ baasicNotificationsRouteService.subscriptions.users.batch.create.expand({});
 ```
 
 
-### baasicNotificationsRouteService.subscriptions.users.batch.delete() 
+### baasicNotificationsRouteService.subscriptions.users.batch.remove() 
 
-Parses delete user subscriptions batch route; this route does not expose any additional options
+Parses remove user subscriptions batch route; this route does not expose any additional options
 
 
 **Example**:
 ```js
-baasicNotificationsRouteService.subscriptions.users.batch.delete.expand({});
+baasicNotificationsRouteService.subscriptions.users.batch.remove.expand({});
 ```
 
 
@@ -118,9 +118,9 @@ Parses find anonymous subscriptions route which can be expanded with additional 
 **Example**:
 ```js
 baasicNotificationsRouteService.subscriptions.anonymous.find.expand({
-                                searchQuery: '<search-phrase>',
-                                channels: '<channel-name>,<channel-name>'
-                            });
+    searchQuery: '<search-phrase>',
+    channels: '<channel-name>,<channel-name>'
+});
 ```
 
 
@@ -132,8 +132,8 @@ Parses get anonymous subscription route; this route should be expanded with the 
 **Example**:
 ```js
 baasicNotificationsRouteService.subscriptions.anonymous.get.expand({
-                                id: '<subscription-id>'
-                            });
+    id: '<subscription-id>'
+});
 ```
 
 
@@ -148,14 +148,14 @@ baasicNotificationsRouteService.subscriptions.anonymous.batch.create.expand({});
 ```
 
 
-### baasicNotificationsRouteService.subscriptions.anonymous.batch.delete() 
+### baasicNotificationsRouteService.subscriptions.anonymous.batch.remove() 
 
-Parses delete anonymous subscription batch route; this route does not expose any additional options
+Parses remove anonymous subscription batch route; this route does not expose any additional options
 
 
 **Example**:
 ```js
-baasicNotificationsRouteService.subscriptions.anonymous.batch.delete.expand({});
+baasicNotificationsRouteService.subscriptions.anonymous.batch.remove.expand({});
 ```
 
 
@@ -189,9 +189,9 @@ Parses find users registrations route which can be expanded with additional opti
 **Example**:
 ```js
 baasicNotificationsRouteService.registrations.users.find.expand({
-                                searchQuery: '<search-phrase>',
-                                providers: '<provider-name>,<provider-name>'
-                            });
+    searchQuery: '<search-phrase>',
+    providers: '<provider-name>,<provider-name>'
+});
 ```
 
 
@@ -203,8 +203,8 @@ Parses get users registrations route; this route should be expanded with the Id 
 **Example**:
 ```js
 baasicNotificationsRouteService.registrations.users.get.expand({
-                                id: '<registration-id>'
-                            });
+    id: '<registration-id>'
+});
 ```
 
 
@@ -219,14 +219,14 @@ baasicNotificationsRouteService.registrations.users.batch.create.expand({});
 ```
 
 
-### baasicNotificationsRouteService.registrations.users.batch.delete() 
+### baasicNotificationsRouteService.registrations.users.batch.remove() 
 
-Parses delete users registrations batch route; this route does not expose any additional options
+Parses remove users registrations batch route; this route does not expose any additional options
 
 
 **Example**:
 ```js
-baasicNotificationsRouteService.registrations.users.batch.delete.expand({});
+baasicNotificationsRouteService.registrations.users.batch.remove.expand({});
 ```
 
 
@@ -260,9 +260,9 @@ Parses find anonymous registrations route which can be expanded with additional 
 **Example**:
 ```js
 baasicNotificationsRouteService.registrations.anonymous.find.expand({
-                                searchQuery: '<search-phrase>',
-                                providers: '<provider-name>,<provider-name>'
-                            });
+    searchQuery: '<search-phrase>',
+    providers: '<provider-name>,<provider-name>'
+});
 ```
 
 
@@ -274,8 +274,8 @@ Parses get anonymous registrations route; this route should be expanded with the
 **Example**:
 ```js
 baasicNotificationsRouteService.registrations.anonymous.get.expand({
-                                id: '<registration-id>'
-                            });
+    id: '<registration-id>'
+});
 ```
 
 
@@ -290,14 +290,14 @@ baasicNotificationsRouteService.registrations.anonymous.batch.create.expand({});
 ```
 
 
-### baasicNotificationsRouteService.registrations.anonymous.batch.delete() 
+### baasicNotificationsRouteService.registrations.anonymous.batch.remove() 
 
-Parses delete anonymous registrations batch route; this route does not expose any additional options
+Parses remove anonymous registrations batch route; this route does not expose any additional options
 
 
 **Example**:
 ```js
-baasicNotificationsRouteService.registrations.anonymous.batch.delete.expand({});
+baasicNotificationsRouteService.registrations.anonymous.batch.remove.expand({});
 ```
 
 
@@ -320,8 +320,8 @@ Parses get notification settings route; this route should be expanded with the n
 **Example**:
 ```js
 baasicNotificationsRouteService.settings.get.expand({
-                            provider: '<provider-name>'
-                        });
+    provider: '<provider-name>'
+});
 ```
 
 
@@ -333,8 +333,8 @@ Parses update notification settings route; this route should be expanded with th
 **Example**:
 ```js
 baasicNotificationsRouteService.settings.update.expand({
-                            provider: '<provider-name>'
-                        });
+    provider: '<provider-name>'
+});
 ```
 
 
