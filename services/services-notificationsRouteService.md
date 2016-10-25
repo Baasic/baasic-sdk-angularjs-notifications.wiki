@@ -320,7 +320,7 @@ Parses get notification settings route; this route should be expanded with the n
 **Example**:
 ```js
 baasicNotificationsRouteService.settings.get.expand({
-    provider: '<provider-name>'
+    id: '<provider-name>'
 });
 ```
 
@@ -333,7 +333,7 @@ Parses update notification settings route; this route should be expanded with th
 **Example**:
 ```js
 baasicNotificationsRouteService.settings.update.expand({
-    provider: '<provider-name>'
+    id: '<provider-name>'
 });
 ```
 
